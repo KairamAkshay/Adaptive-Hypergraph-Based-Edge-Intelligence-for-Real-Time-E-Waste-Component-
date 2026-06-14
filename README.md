@@ -3,6 +3,8 @@ for E-Waste Image Classification with
 Continual Learning Support and Edge Deployment Optimization
 
 # HGMLNet — E-Waste Image Classification
+
+https://colab.research.google.com/drive/1-zw0zsN5vGjSByhWQ36EyhJzMTevomDg
  
 > **Hypergraph Multi-Level Network** for high-accuracy e-waste classification using ConvNeXt-Tiny + HGNN + CBAM Attention.  
 > Achieves **97%+ accuracy** on the Kaggle E-Waste Image Dataset.
