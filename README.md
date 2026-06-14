@@ -1,4 +1,6 @@
-# Adaptive-Hypergraph-Based-Edge-Intelligence-for-Real-Time-E-Waste-Component-
+# HGMLNet: A Hypergraph Multi-Level Attention Network
+for E-Waste Image Classification with
+Continual Learning Support and Edge Deployment Optimization
 
 # HGMLNet — E-Waste Image Classification
  
